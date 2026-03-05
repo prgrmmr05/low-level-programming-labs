@@ -15,7 +15,7 @@ msg_welcome db '--------------------------------------------------', 13, 10
 ; --- Сообщения для ввода ---
 msg_input_x db 'Enter integer X (not 0): ', 0
 msg_input_b db 'Enter parameter b (integer): ', 0
-
+    
 msg_error_fmt db 'Error: Invalid input! Only integer allowed.',13,10,0
 msg_error_zero db 'Error: X cannot be 0!',13,10,0
 
